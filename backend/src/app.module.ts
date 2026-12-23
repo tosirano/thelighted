@@ -11,6 +11,10 @@ import { OrdersModule } from './modules/orders/orders.module';
 import { AuthModule } from './modules/auth/auth.module';
 import { AdminModule } from './modules/admin/admin.module';
 import { PaymentsModule } from './modules/payments/payments.module';
+import { AnalyticsModule } from './modules/analytics/analytics.module';
+import { CloudinaryModule } from './modules/cloudinary/cloudinary.module';
+import { ContactModule } from './modules/contact/contact.module';
+import { InstagramModule } from './modules/instagram/instagram.module';
 import { JwtAuthGuard } from './common/guards/jwt-auth.guard';
 import { RolesGuard } from './common/guards/roles.guard';
 
@@ -58,6 +62,10 @@ import { RolesGuard } from './common/guards/roles.guard';
     AuthModule,
     AdminModule,
     PaymentsModule,
+    AnalyticsModule,
+    CloudinaryModule,
+    ContactModule,
+    InstagramModule,
   ],
   controllers: [AppController],
   providers: [
