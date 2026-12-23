@@ -57,8 +57,7 @@ export class AuthService {
       jti,
     });
 
-    const refreshTokenSecret =
-      process.env.REFRESH_TOKEN_SECRET || 'refresh-secret';
+    const refreshTokenSecret = process.env.REFRESH_TOKEN_SECRET;
     const refreshTokenExpiresIn = process.env.REFRESH_TOKEN_EXPIRES_IN || '7d';
     const refreshTtl = this.parseExpiresIn(refreshTokenExpiresIn);
 
@@ -193,8 +192,7 @@ export class AuthService {
   }
 
   async refreshTokens(refreshToken: string) {
-    const refreshTokenSecret =
-      process.env.REFRESH_TOKEN_SECRET || 'refresh-secret';
+    const refreshTokenSecret = process.env.REFRESH_TOKEN_SECRET;
 
     let payload: any;
     try {
