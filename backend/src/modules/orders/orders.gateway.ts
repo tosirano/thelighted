@@ -69,7 +69,7 @@ export class OrdersGateway implements OnGatewayConnection, OnGatewayDisconnect {
 
     try {
       const payload = this.jwtService.verify<OrderSocketUser>(token, {
-        secret: this.configService.get('JWT_SECRET') || 'your-secret-key',
+        secret: this.configService.get<string>('JWT_SECRET'),
       });
 
       if (!payload.restaurantId) {

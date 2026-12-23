@@ -76,7 +76,7 @@ export class PaymentsGateway
 
     try {
       const payload = this.jwtService.verify<PaymentSocketUser>(token, {
-        secret: this.configService.get('JWT_SECRET') || 'your-secret-key',
+        secret: this.configService.get<string>('JWT_SECRET'),
       });
 
       if (!payload.restaurantId) {
